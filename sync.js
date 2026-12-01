@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'interviewDiagDone'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -134,6 +134,17 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
+  function mergeInterviewDiagDone(L, R) { // interviewDiagDone: per-question newest ts wins (Interview repo only)
+    L = (L && typeof L === 'object') ? L : {};
+    R = (R && typeof R === 'object') ? R : {};
+    var out = {};
+    Object.keys(R).forEach(function (k) { out[k] = R[k]; });
+    Object.keys(L).forEach(function (k) {
+      var l = L[k], r = out[k];
+      if (!r || (l && typeof l.ts === 'number' && (typeof r.ts !== 'number' || l.ts >= r.ts))) out[k] = l;
+    });
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -148,6 +159,7 @@
       else if (k === 'notepadCleared' || k === 'qualityCleared') out[k] = mergeCleared(L, R);
       else if (k === 'backdoorLog') out[k] = mergeLog(L, R);
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
+      else if (k === 'interviewDiagDone') out[k] = mergeInterviewDiagDone(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
