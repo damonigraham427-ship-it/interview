@@ -21,7 +21,7 @@
    "questions": [
     {
      "id": "army-1",
-     "question": "You are a 25H \u2014 a network communications systems specialist. Explain what you actually do, in plain language."
+     "question": "You are a 25H — a network communications systems specialist. Explain what you actually do, in plain language."
     },
     {
      "id": "army-2",
@@ -41,7 +41,7 @@
     },
     {
      "id": "army-6",
-     "question": "Your node keeps about 30 soldiers connected on data and voice. When it goes down in the field, what do you do first \u2014 and what do the people depending on it see from you?"
+     "question": "Your node keeps about 30 soldiers connected on data and voice. When it goes down in the field, what do you do first — and what do the people depending on it see from you?"
     },
     {
      "id": "army-7",
@@ -53,7 +53,7 @@
     },
     {
      "id": "army-9",
-     "question": "Your job has exact build steps and checklists. Tell us about them \u2014 and what happens if you skip a step or rush one."
+     "question": "Your job has exact build steps and checklists. Tell us about them — and what happens if you skip a step or rush one."
     },
     {
      "id": "army-10",
@@ -95,7 +95,7 @@
     },
     {
      "id": "duty-5",
-     "question": "You hold access to both unclassified and classified computer networks \u2014 NIPR and SIPR. What does keeping that access require of you day to day?"
+     "question": "You hold access to both unclassified and classified computer networks — NIPR and SIPR. What does keeping that access require of you day to day?"
     },
     {
      "id": "duty-6",
@@ -123,7 +123,7 @@
     },
     {
      "id": "resume-2",
-     "question": "Walk us through your networking work \u2014 what systems are you responsible for, and who depends on them?"
+     "question": "Walk us through your networking work — what systems are you responsible for, and who depends on them?"
     },
     {
      "id": "resume-3",
@@ -131,7 +131,7 @@
     },
     {
      "id": "resume-4",
-     "question": "Walk us through your education \u2014 what you have finished, what you are studying now, and where it is headed."
+     "question": "Walk us through your education — what you have finished, what you are studying now, and where it is headed."
     }
    ],
    "title": "Resume questions"
@@ -140,7 +140,7 @@
    "questions": [
     {
      "id": "scenario-1",
-     "question": "You see a coworker do something against policy \u2014 not dangerous, but clearly against the rules. What do you do?"
+     "question": "You see a coworker do something against policy — not dangerous, but clearly against the rules. What do you do?"
     },
     {
      "id": "scenario-2",
@@ -165,7 +165,7 @@
     },
     {
      "id": "realities-2",
-     "question": "Firefighting is dangerous \u2014 you will run toward what everyone else runs from. How have you thought about that?"
+     "question": "Firefighting is dangerous — you will run toward what everyone else runs from. How have you thought about that?"
     },
     {
      "id": "realities-3",
@@ -177,7 +177,7 @@
     },
     {
      "id": "realities-5",
-     "question": "Your first year is probation \u2014 lowest on the crew, extra duties, constant evaluation. Why would that work for you?"
+     "question": "Your first year is probation — lowest on the crew, extra duties, constant evaluation. Why would that work for you?"
     }
    ],
    "title": "Job realities"
@@ -194,7 +194,211 @@
     }
    ],
    "title": "Closing"
+  },
+  {
+   "questions": [
+    {
+     "id": "mot-1",
+     "question": "Why do you want to be a firefighter?"
+    },
+    {
+     "id": "mot-2",
+     "question": "Why do you want to work for this department specifically?"
+    },
+    {
+     "id": "mot-3",
+     "question": "What do you know about our department and the community we serve?"
+    },
+    {
+     "id": "mot-4",
+     "question": "What experiences have prepared you for the fire service?"
+    },
+    {
+     "id": "mot-5",
+     "question": "What does integrity mean to you as a firefighter?"
+    },
+    {
+     "id": "mot-6",
+     "question": "Where do you see yourself in 5 to 10 years?"
+    }
+   ],
+   "title": "Motivation & Background"
+  },
+  {
+   "questions": [
+    {
+     "id": "eth-1",
+     "question": "If you saw another firefighter violate department policy, what would you do?"
+    },
+    {
+     "id": "eth-2",
+     "question": "Have you ever broken the law? What did you learn from it?"
+    },
+    {
+     "id": "eth-3",
+     "question": "Would you report a close friend, or a member of your own crew, if they committed misconduct?"
+    },
+    {
+     "id": "eth-4",
+     "question": "What would you do if your captain gave you an order that violated policy?"
+    },
+    {
+     "id": "eth-5",
+     "question": "Is loyalty to your crew more important than loyalty to department policy and the public?"
+    }
+   ],
+   "title": "Ethics & Integrity"
+  },
+  {
+   "questions": [
+    {
+     "id": "str-1",
+     "question": "Describe a time you were under extreme stress. How did you handle it?"
+    },
+    {
+     "id": "str-2",
+     "question": "How do you deal with anger or frustration?"
+    },
+    {
+     "id": "str-3",
+     "question": "Tell us about a time someone challenged you in front of others. How did you handle it?"
+    },
+    {
+     "id": "str-4",
+     "question": "How do you respond to criticism?"
+    },
+    {
+     "id": "str-5",
+     "question": "What would you do if a patient or a bystander verbally abused you on a call?"
+    }
+   ],
+   "title": "Stress, Conflict & Emotional Control"
+  },
+  {
+   "questions": [
+    {
+     "id": "jud-1",
+     "question": "You arrive at a call and the people involved give you conflicting stories about what happened. What do you do?"
+    },
+    {
+     "id": "jud-2",
+     "question": "A patient who clearly needs treatment refuses care and starts to walk away. How do you respond?"
+    },
+    {
+     "id": "jud-3",
+     "question": "You arrive at a car accident and the driver smells of alcohol. Walk us through your actions."
+    },
+    {
+     "id": "jud-4",
+     "question": "An injured patient refuses transport to the hospital. What do you do now?"
+    },
+    {
+     "id": "jud-5",
+     "question": "You are treating a patient and the crowd around you becomes hostile. How do you proceed?"
+    }
+   ],
+   "title": "Decision-Making & Judgment"
+  },
+  {
+   "questions": [
+    {
+     "id": "com-1",
+     "question": "What is community risk reduction, and why does it matter to a fire department?"
+    },
+    {
+     "id": "com-2",
+     "question": "How does a fire department build trust with the public?"
+    },
+    {
+     "id": "com-3",
+     "question": "How would you handle a resident who distrusts the fire department and does not want your help?"
+    },
+    {
+     "id": "com-4",
+     "question": "What role does discretion play on a call — for example, a minor fire code problem in someone's home?"
+    },
+    {
+     "id": "com-5",
+     "question": "How would you work with young people in the community, such as fire prevention education in schools?"
+    }
+   ],
+   "title": "Community Service & Public Trust"
+  },
+  {
+   "questions": [
+    {
+     "id": "acc-1",
+     "question": "When is it acceptable for firefighters to force entry into a home, or to physically restrain a combative patient?"
+    },
+    {
+     "id": "acc-2",
+     "question": "How do you keep personal bias from affecting how you treat patients and residents?"
+    },
+    {
+     "id": "acc-3",
+     "question": "How do you handle a mistake you make on a call?"
+    },
+    {
+     "id": "acc-4",
+     "question": "Should firefighters be held to a higher standard than the general public?"
+    },
+    {
+     "id": "acc-5",
+     "question": "What does de-escalation mean to you on a call?"
+    }
+   ],
+   "title": "Accountability, Bias & Conduct on Scene"
+  },
+  {
+   "questions": [
+    {
+     "id": "his-1",
+     "question": "Have you ever used illegal drugs?"
+    },
+    {
+     "id": "his-2",
+     "question": "Have you ever been fired or disciplined at a job?"
+    },
+    {
+     "id": "his-3",
+     "question": "Have you ever lied to a supervisor?"
+    },
+    {
+     "id": "his-4",
+     "question": "Have you ever failed to follow the rules at work?"
+    },
+    {
+     "id": "his-5",
+     "question": "What is your biggest weakness?"
+    }
+   ],
+   "title": "Personal History & Red Flags"
+  },
+  {
+   "questions": [
+    {
+     "id": "clo-1",
+     "question": "Why should we hire you over the other candidates?"
+    },
+    {
+     "id": "clo-2",
+     "question": "What would your former supervisors say about you?"
+    },
+    {
+     "id": "clo-3",
+     "question": "What concerns do you have about becoming a firefighter?"
+    },
+    {
+     "id": "clo-4",
+     "question": "Is there anything else we should know about you?"
+    },
+    {
+     "id": "clo-5",
+     "question": "Do you have any questions for us?"
+    }
+   ],
+   "title": "Closing / Curveball Questions"
   }
  ],
- "title": "Fire Department Panel Interview \u2014 Diagnostic"
+ "title": "Fire Department Panel Interview — Diagnostic"
 }
