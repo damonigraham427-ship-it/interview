@@ -507,7 +507,43 @@
       "questions": [
         {
           "id": "hfd1-1",
+          "question": "Tell us about yourself."
+        },
+        {
+          "id": "hfd1-2",
+          "question": "Why do you want to be a firefighter?"
+        },
+        {
+          "id": "hfd1-3",
+          "question": "Why the Houston Fire Department?"
+        },
+        {
+          "id": "hfd1-4",
+          "question": "What do you know about HFD?"
+        },
+        {
+          "id": "hfd1-5",
+          "question": "Why should HFD hire you?"
+        },
+        {
+          "id": "hfd1-6",
+          "question": "What have you done to prepare for this career?"
+        },
+        {
+          "id": "hfd1-7",
+          "question": "How does your Army experience prepare you for the fire service?"
+        },
+        {
+          "id": "hfd1-8",
           "question": "What is the job of a probationary firefighter?"
+        },
+        {
+          "id": "hfd1-9",
+          "question": "Where do you see yourself in five years?"
+        },
+        {
+          "id": "hfd1-10",
+          "question": "Do you have any questions for this board?"
         }
       ]
     },
@@ -565,6 +601,10 @@
         {
           "id": "hfd2-13",
           "question": "You witness someone being harassed. What do you do?"
+        },
+        {
+          "id": "hfd2-14",
+          "question": "Would you ever disobey an order? When?"
         }
       ]
     },
@@ -577,18 +617,38 @@
         },
         {
           "id": "hfd3-2",
-          "question": "Are you on any other department's hiring list? What if another city calls you first?"
+          "question": "Tell us about a mistake you have made and what you learned from it."
         },
         {
           "id": "hfd3-3",
-          "question": "How will you handle the stress of this job?"
+          "question": "What are your strengths? Your weaknesses?"
         },
         {
           "id": "hfd3-4",
-          "question": "Is there anything in your past you would like to explain to this panel before the background investigation?"
+          "question": "Are you on any other department's hiring list? What if another city calls you first?"
         },
         {
           "id": "hfd3-5",
+          "question": "How do you and your family feel about 24-hour shifts?"
+        },
+        {
+          "id": "hfd3-6",
+          "question": "How will you handle the stress of this job?"
+        },
+        {
+          "id": "hfd3-7",
+          "question": "Give an example of working as part of a team to reach a goal."
+        },
+        {
+          "id": "hfd3-8",
+          "question": "Is there anything in your past you would like to explain to this panel before the background investigation?"
+        },
+        {
+          "id": "hfd3-9",
+          "question": "Why should we select you over the other candidates?"
+        },
+        {
+          "id": "hfd3-10",
           "question": "What are the advantages and disadvantages of a diverse team?"
         }
       ]
