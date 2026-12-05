@@ -1,1 +1,159 @@
-{"sections":[{"questions":[{"id":"opening-1","question":"Tell us about yourself."},{"id":"opening-2","question":"Why do you want to join the fire service?"},{"id":"opening-3","question":"Why do you want to work for this department?"}],"title":"Opening"},{"questions":[{"id":"army-1","question":"You are a 25H — a network communications systems specialist. Explain what you actually do, in plain language."},{"id":"army-2","question":"Tell us about a time you had to work as part of a team under stress. What was your role?"},{"id":"army-3","question":"How does the chain of command work in your unit, and how do you handle an order you disagree with?"},{"id":"army-4","question":"Tell us about a time you led other soldiers. What did you do, and how did it turn out?"},{"id":"army-5","question":"Tell us about a time you failed at something. What happened, and what did you change afterward?"}],"title":"His Army / 25H experience, translated"},{"questions":[{"id":"resume-1","question":"Why are you leaving the Army?"},{"id":"resume-2","question":"Walk us through your networking work — what systems are you responsible for, and who depends on them?"},{"id":"resume-3","question":"You are taking an EMT-B course now. Why, and where are you in it?"},{"id":"resume-4","question":"Walk us through your education — what you have finished, what you are studying now, and where it is headed."}],"title":"Resume questions"},{"questions":[{"id":"scenario-1","question":"You see a coworker do something against policy — not dangerous, but clearly against the rules. What do you do?"},{"id":"scenario-2","question":"You and a senior firefighter disagree on how to handle something at a scene. Walk us through what you do."},{"id":"scenario-3","question":"You make a mistake on a call. Nobody else saw it, and the outcome was fine. What do you do?"},{"id":"scenario-4","question":"A member of the public is angry and in your face at a scene. How do you handle it?"}],"title":"Scenario and ethics"},{"questions":[{"id":"realities-1","question":"This job means 24-hour shifts, holidays, and missed family events. How do you feel about that, honestly?"},{"id":"realities-2","question":"Firefighting is dangerous — you will run toward what everyone else runs from. How have you thought about that?"},{"id":"realities-3","question":"The physical demands are real: heat, weight, stairs, no sleep. How are you preparing your body for that?"},{"id":"realities-4","question":"The academy will treat you like a recruit again, after years in the Army. How will you handle that?"},{"id":"realities-5","question":"Your first year is probation — lowest on the crew, extra duties, constant evaluation. Why would that work for you?"}],"title":"Job realities"},{"questions":[{"id":"closing-1","question":"We have a stack of qualified candidates. Why should we hire you over them?"},{"id":"closing-2","question":"What questions do you have for this panel?"}],"title":"Closing"}],"title":"Fire Department Panel Interview — Diagnostic"}
+{
+ "sections": [
+  {
+   "questions": [
+    {
+     "id": "opening-1",
+     "question": "Tell us about yourself."
+    },
+    {
+     "id": "opening-2",
+     "question": "Why do you want to join the fire service?"
+    },
+    {
+     "id": "opening-3",
+     "question": "Why do you want to work for this department?"
+    }
+   ],
+   "title": "Opening"
+  },
+  {
+   "questions": [
+    {
+     "id": "army-1",
+     "question": "You are a 25H \u2014 a network communications systems specialist. Explain what you actually do, in plain language."
+    },
+    {
+     "id": "army-2",
+     "question": "Tell us about a time you had to work as part of a team under stress. What was your role?"
+    },
+    {
+     "id": "army-3",
+     "question": "How does the chain of command work in your unit, and how do you handle an order you disagree with?"
+    },
+    {
+     "id": "army-4",
+     "question": "Tell us about a time you led other soldiers. What did you do, and how did it turn out?"
+    },
+    {
+     "id": "army-5",
+     "question": "Tell us about a time you failed at something. What happened, and what did you change afterward?"
+    },
+    {
+     "id": "army-6",
+     "question": "Your node keeps about 30 soldiers connected on data and voice. When it goes down in the field, what do you do first \u2014 and what do the people depending on it see from you?"
+    },
+    {
+     "id": "army-7",
+     "question": "Walk us through how you troubleshoot when the network breaks. How do you decide whether the problem is at your node, or somewhere far away that you cannot touch?"
+    },
+    {
+     "id": "army-8",
+     "question": "You work with encryption equipment that protects classified traffic. Why should that make this panel trust you inside people's homes and with their medical information?"
+    },
+    {
+     "id": "army-9",
+     "question": "Your job has exact build steps and checklists. Tell us about them \u2014 and what happens if you skip a step or rush one."
+    },
+    {
+     "id": "army-10",
+     "question": "You have signed for and inventoried expensive, sensitive equipment. How does that carry over to apparatus and equipment checks in a fire station?"
+    },
+    {
+     "id": "army-11",
+     "question": "Tell us about a time you had to teach a newer soldier your equipment or your setup. How did you know they actually understood it?"
+    },
+    {
+     "id": "army-12",
+     "question": "Tell us about a time the plan changed at the last minute and you had to tear down and rebuild your setup. What did you do, and how long did it take?"
+    },
+    {
+     "id": "army-13",
+     "question": "What part of your Army job transfers the least to the fire service? Be honest with us."
+    }
+   ],
+   "title": "His Army / 25H experience, translated"
+  },
+  {
+   "questions": [
+    {
+     "id": "resume-1",
+     "question": "Why are you leaving the Army?"
+    },
+    {
+     "id": "resume-2",
+     "question": "Walk us through your networking work \u2014 what systems are you responsible for, and who depends on them?"
+    },
+    {
+     "id": "resume-3",
+     "question": "You are taking an EMT-B course now. Why, and where are you in it?"
+    },
+    {
+     "id": "resume-4",
+     "question": "Walk us through your education \u2014 what you have finished, what you are studying now, and where it is headed."
+    }
+   ],
+   "title": "Resume questions"
+  },
+  {
+   "questions": [
+    {
+     "id": "scenario-1",
+     "question": "You see a coworker do something against policy \u2014 not dangerous, but clearly against the rules. What do you do?"
+    },
+    {
+     "id": "scenario-2",
+     "question": "You and a senior firefighter disagree on how to handle something at a scene. Walk us through what you do."
+    },
+    {
+     "id": "scenario-3",
+     "question": "You make a mistake on a call. Nobody else saw it, and the outcome was fine. What do you do?"
+    },
+    {
+     "id": "scenario-4",
+     "question": "A member of the public is angry and in your face at a scene. How do you handle it?"
+    }
+   ],
+   "title": "Scenario and ethics"
+  },
+  {
+   "questions": [
+    {
+     "id": "realities-1",
+     "question": "This job means 24-hour shifts, holidays, and missed family events. How do you feel about that, honestly?"
+    },
+    {
+     "id": "realities-2",
+     "question": "Firefighting is dangerous \u2014 you will run toward what everyone else runs from. How have you thought about that?"
+    },
+    {
+     "id": "realities-3",
+     "question": "The physical demands are real: heat, weight, stairs, no sleep. How are you preparing your body for that?"
+    },
+    {
+     "id": "realities-4",
+     "question": "The academy will treat you like a recruit again, after years in the Army. How will you handle that?"
+    },
+    {
+     "id": "realities-5",
+     "question": "Your first year is probation \u2014 lowest on the crew, extra duties, constant evaluation. Why would that work for you?"
+    }
+   ],
+   "title": "Job realities"
+  },
+  {
+   "questions": [
+    {
+     "id": "closing-1",
+     "question": "We have a stack of qualified candidates. Why should we hire you over them?"
+    },
+    {
+     "id": "closing-2",
+     "question": "What questions do you have for this panel?"
+    }
+   ],
+   "title": "Closing"
+  }
+ ],
+ "title": "Fire Department Panel Interview \u2014 Diagnostic"
+}
