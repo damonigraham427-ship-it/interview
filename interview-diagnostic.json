@@ -398,6 +398,109 @@
     }
    ],
    "title": "Closing / Curveball Questions"
+  },
+  {
+   "questions": [
+    {
+     "id": "bkg-1",
+     "question": "Have you applied to other fire departments or agencies?"
+    },
+    {
+     "id": "bkg-2",
+     "question": "Have you had any car accidents recently?"
+    },
+    {
+     "id": "bkg-3",
+     "question": "How many speeding tickets or driving infractions are on your record?"
+    },
+    {
+     "id": "bkg-4",
+     "question": "How do you think your friends would describe you?"
+    },
+    {
+     "id": "bkg-5",
+     "question": "What do you expect from this department?"
+    },
+    {
+     "id": "bkg-6",
+     "question": "What are your expectations of the firefighter position?"
+    },
+    {
+     "id": "bkg-7",
+     "question": "In what areas did you excel in your previous position?"
+    },
+    {
+     "id": "bkg-8",
+     "question": "What is your biggest source of motivation?"
+    }
+   ],
+   "title": "Background & Expectations"
+  },
+  {
+   "questions": [
+    {
+     "id": "skl-1",
+     "question": "How do you manage your personal fitness?"
+    },
+    {
+     "id": "skl-2",
+     "question": "Do you generally work well with others?"
+    },
+    {
+     "id": "skl-3",
+     "question": "What methods do you use to communicate with your crew and your officers?"
+    },
+    {
+     "id": "skl-4",
+     "question": "How do you collaborate with the firefighters you lead?"
+    },
+    {
+     "id": "skl-5",
+     "question": "What are the three qualities of a great company officer?"
+    },
+    {
+     "id": "skl-6",
+     "question": "What are the three qualities of an outstanding firefighter?"
+    },
+    {
+     "id": "skl-7",
+     "question": "Name your three best assets."
+    },
+    {
+     "id": "skl-8",
+     "question": "Tell us about the biggest problems you have faced, and how you remedied them."
+    },
+    {
+     "id": "skl-9",
+     "question": "Do you practice your firefighting skills outside of work?"
+    },
+    {
+     "id": "skl-10",
+     "question": "How often do you dedicate time to developing your skills?"
+    }
+   ],
+   "title": "Skills & Abilities"
+  },
+  {
+   "questions": [
+    {
+     "id": "sit-1",
+     "question": "A resident comes to the station concerned about a fire hazard in their neighborhood — for example, repeated illegal burning. How do you respond?"
+    },
+    {
+     "id": "sit-2",
+     "question": "During a fire inspection or investigation, a property owner refuses to cooperate or give you information. How do you respond?"
+    },
+    {
+     "id": "sit-3",
+     "question": "Late one night, you and your partner are on a call where a shooting has occurred. Your partner is injured, and the shooter has left the scene. How do you respond?"
+    },
+    {
+     "id": "sit-4",
+     "question": "You respond to a call at your sister's home and find a serious fire code violation. Do you handle it the same as anyone else's?"
+    }
+   ],
+   "title": "Situational Questions"
   }
  ],
  "title": "Fire Department Panel Interview — Diagnostic"
