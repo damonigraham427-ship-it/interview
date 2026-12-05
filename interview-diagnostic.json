@@ -70,6 +70,42 @@
     {
      "id": "army-13",
      "question": "What part of your Army job transfers the least to the fire service? Be honest with us."
+    },
+    {
+     "id": "army-14",
+     "question": "You make your own cables in your job. What does that involve, and why would a fire department care that you can build and repair things instead of waiting on a replacement?"
+    },
+    {
+     "id": "army-15",
+     "question": "You work from a PMCS maintenance checklist. Tell us what PMCS is, and how it maps onto checking a fire truck at the start of a shift."
+    },
+    {
+     "id": "army-16",
+     "question": "You are trained in Tactical Combat Casualty Care. What does that training cover, and where would it show up in this job?"
+    },
+    {
+     "id": "army-17",
+     "question": "Your job runs on radio operating procedures. What are they, and how do they carry over to talking on the radio at a fire?"
+    },
+    {
+     "id": "army-18",
+     "question": "You hold access to both unclassified and classified computer networks \u2014 NIPR and SIPR. What does keeping that access require of you day to day?"
+    },
+    {
+     "id": "army-19",
+     "question": "You are responsible for vehicle dispatch. What does that involve, and what happens when a dispatch goes wrong?"
+    },
+    {
+     "id": "army-20",
+     "question": "You work from a truck service flow chart. Walk us through how a flow chart like that helps you find a fault instead of guessing."
+    },
+    {
+     "id": "army-21",
+     "question": "You maintain generators using a maintenance checklist and operating procedures. Why does that matter to a fire station?"
+    },
+    {
+     "id": "army-22",
+     "question": "Your equipment runs on a 60-day maintenance flow chart. What does a cycle like that prevent?"
     }
    ],
    "title": "His Army / 25H experience, translated"
